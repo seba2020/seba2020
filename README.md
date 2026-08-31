@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./unnamed.png" alt="Sebastian Hondarza" width="420" />
+</div>
+
 # Hi, I'm Sebastian Hondarza 👋
 
 ## Software Engineer
